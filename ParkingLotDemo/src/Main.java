@@ -10,7 +10,7 @@ import java.util.*;
 import java.util.stream.Collectors;
 
 public class Main {
-    public static void main(String[] args) throws Exception {
+    public static void main(String[] args) {
         List<ParkingSpot> floor1Spots = new ArrayList<>();
         List<ParkingSpot> floor2Spots = new ArrayList<>();
         int spotsPerFloor = 10;
